@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 // API Base URL
-export const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+export const API_URL = import.meta.env.VITE_API_URL || 'https://event-me-backend-deployment.vercel.app/api';
 
 // Create axios instance with default config
 const api = axios.create({
